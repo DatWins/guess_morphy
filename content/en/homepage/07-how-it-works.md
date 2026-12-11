@@ -7,7 +7,7 @@ header_menu: true
 ---
 Each game is one page made from its moves. Every game is worth **100 points**, shared evenly over the moves you guess. The page checks every move you type with a chess move generator, so it knows which moves are legal and which one was played in the game. Games are sorted into the opening menus by their first moves.
 
-The 210 games are Paul Morphy's games, played with either colour: you always take Morphy's side.
+The 211 games are Paul Morphy's games, played with either colour: you always take Morphy's side.
 
 ## Tools
 - [chess.js](https://github.com/jhlywa/chess.js) checks the moves you type
